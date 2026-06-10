@@ -4,3 +4,10 @@ if a%2==0:
 else:
 	print(a,"is odd")
 
+
+a=input("enter a name")
+if a==a[::-1]:
+	print(a,"its palindrome")
+else:
+	print(a,"its mot palindrome")
+
